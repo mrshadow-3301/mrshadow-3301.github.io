@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shadow | Cyber Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  background-color: #000;
+  color: #00ff88;
+  font-family: monospace;
+  text-align: center;
+}
+
+header {
+  padding: 40px 20px;
+  border-bottom: 1px solid #00ff88;
+}
+
+h1 {
+  font-size: 36px;
+}
+
+.section {
+  padding: 30px 20px;
+}
+
+.card {
+  border: 1px solid #00ff88;
+  padding: 20px;
+  margin: 20px auto;
+  max-width: 500px;
+  background-color: #111;
+  border-radius: 8px;
+}
+
+footer {
+  padding: 20px;
+  border-top: 1px solid #00ff88;
+  font-size: 14px;
+}
+
+.glow {
+  text-shadow: 0 0 8px #00ff88;
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1 class="glow">SHADOW</h1>
+  <p>> Cybersecurity Learner | Ethical Explorer</p>
+</header>
+
+<div class="section">
+  <div class="card">
+    <h2>About</h2>
+    <p>Building my journey in cybersecurity. Learning networking, OSINT, Linux, and web security fundamentals.</p>
+  </div>
+
+  <div class="card">
+    <h2>Skills</h2>
+    <p>• Networking Basics</p>
+    <p>• Linux Fundamentals</p>
+    <p>• OSINT Research</p>
+    <p>• Web Security Basics</p>
+  </div>
+
+  <div class="card">
+    <h2>Projects</h2>
+    <p>Coming soon: Cyber lab writeups and security research.</p>
+  </div>
+</div>
+
+<footer>
+  © 2026 Shadow | Cyber Portfolio
+</footer>
+
+</body>
+</html>
+              
